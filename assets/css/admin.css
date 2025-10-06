@@ -1,0 +1,7 @@
+/* assets/css/admin.css */
+.ewmt-wrap .ewmt-flex{display:flex;gap:20px;align-items:flex-start}
+.ewmt-wrap .ewmt-col{flex:1;min-width:0}
+.ewmt-card{background:#fff;border:1px solid #ccd0d4;border-radius:6px;padding:16px;margin-bottom:20px}
+.ewmt-stats{margin:0;padding-left:18px;list-style:disc}
+.ewmt-actions .button{margin-right:6px}
+
